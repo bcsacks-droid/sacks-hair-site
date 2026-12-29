@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>David at Zimmiz</title>
-<meta name="description" content="David at Zimmiz Hair Designers, Ponte Vedra Beach. Haircuts, color, highlights and styling. See prices, ask for an appointment, find the salon.">
+<title>Sacks Appeal: Hair by David, Ponte Vedra Beach</title>
+<meta name="description" content="Sacks Appeal: hair by David at Zimmiz Hair Designers. Extensions, color, cuts and waxing in Ponte Vedra Beach. English &amp; Español. See prices and request an appointment.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,21 +30,27 @@ header nav{display:flex;gap:24px}header nav a{text-decoration:none;padding:12px 
 header .btn{min-height:44px;padding:8px 20px;font-size:16px;white-space:nowrap}
 .dark{background:var(--sea);color:#fff}
 .hero{position:relative;overflow:hidden;padding:0}
-.hero .in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(40px,6vw,76px) max(5vw,18px) clamp(150px,17vw,230px);max-width:1290px}
+.hero .in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(40px,6vw,76px) max(5vw,18px) clamp(190px,23vw,300px);max-width:1290px}
 .hero p{font-size:20px;line-height:1.5;margin:20px 0 28px;max-width:44ch;color:#e6f3ef}
+.hero h1{font-size:clamp(48px,7.4vw,84px)}.hero .lang{font-size:18px;font-weight:600;color:var(--honey);margin:-10px 0 28px}
+.pill{display:inline-block;margin-bottom:20px;padding:7px 16px;border-radius:999px;background:rgb(255 255 255/.14);font-size:16px;font-weight:600;line-height:1.35}
+.eye{font-weight:600;color:var(--copper);margin-bottom:8px}
 .go{display:flex;flex-wrap:wrap;gap:12px}
-.waves{position:absolute;inset:auto 0 0;width:100%;height:clamp(200px,31vw,400px);display:block}
+.waves{position:absolute;inset:auto 0 0;width:100%;height:clamp(200px,25vw,330px);display:block}
 .pic[hidden]{display:none}.pic{margin:0;justify-self:center;width:min(100%,360px);aspect-ratio:4/5;border-radius:180px 180px 14px 14px;background:linear-gradient(#cfe6df,#8fbfb4);overflow:hidden;display:grid;place-items:center;text-align:center;color:var(--deep);box-shadow:0 0 0 8px rgb(255 255 255/.16)}
 .pic img{width:100%;height:100%;object-fit:cover}.pic span{padding:24px;font-size:18px;line-height:1.4;max-width:16ch}
 .facts{background:var(--deep);color:#fff}.facts .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:26px max(5vw,18px);max-width:1290px}
 .facts b{display:block;font:400 23px/1.25 Marcellus,Georgia,serif;color:var(--honey)}
 .lead{margin:14px 0 36px;font-size:19px;color:var(--soft)}
-.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px clamp(32px,6vw,88px)}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto 1fr auto;gap:44px clamp(32px,6vw,88px);margin-top:36px}
+.menu>div:nth-child(2){grid-row:span 2}.menu>div:nth-child(4){grid-column:1/-1}.menu>div:nth-child(4) ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(28px,4vw,56px)}
+.menu div>p{color:var(--soft);margin-top:6px}
 .menu ul,.hrs{list-style:none;margin:12px 0 0;padding:0}
 .menu li,.hrs li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
 .menu li small{display:block;color:var(--soft);font-size:15px;line-height:1.4}
-.menu li b,.hrs b{font-weight:600;white-space:nowrap}
-.note{margin-top:34px;color:var(--soft);font-size:16px}
+.menu li b,.hrs b{font-weight:600;white-space:nowrap;flex:none}
+.note{margin-top:34px;color:var(--soft);font-size:16px}.note+.note{margin-top:10px}.note.wide{margin:0}
+.short{display:none}
 .book{background:var(--foam)}
 .book .in,.find .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,84px);align-items:start}
 form{background:#fff;border-radius:18px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
@@ -63,23 +69,24 @@ form .btn{background:var(--sea);color:#fff}form .btn:hover{background:var(--deep
 .find address{font-style:normal;font-size:20px;line-height:1.5;margin:14px 0 18px}.find .btn{background:var(--sea);color:#fff}.find .btn:hover{background:var(--deep)}.find .btn.line{background:none;color:var(--sea)}.find .btn.line:hover{background:var(--foam)}
 footer{background:var(--deep);color:#dcebe7;font-size:16px}footer .in{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between;padding:28px max(5vw,18px);max-width:1290px}
 @media(max-width:900px){header nav{display:none}}
-@media(max-width:760px){.hero .in,.menu,.book .in,.find .in,.steps,.tips{grid-template-columns:minmax(0,1fr)}.hero .in{padding-bottom:170px}.pic{width:min(72%,270px)}.facts .in{gap:16px;grid-template-columns:minmax(0,1fr)}.steps{gap:26px}}
-@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}.go .btn{flex:1 1 100%}}
+@media(max-width:760px){.hero .in,.menu,.menu>div:nth-child(4) ul,.book .in,.find .in,.steps,.tips{grid-template-columns:minmax(0,1fr)}.menu>div:nth-child(2){grid-row:auto}.menu{grid-template-rows:none}.hero .in{padding-bottom:170px}.pic{width:min(72%,270px)}.facts .in{gap:16px;grid-template-columns:minmax(0,1fr)}.steps{gap:26px}}
+@media(max-width:480px){.long{display:none}.short{display:inline}form{grid-template-columns:minmax(0,1fr)}.go .btn{flex:1 1 100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<header><div class="in"><b>David at Zimmiz</b>
-<nav aria-label="Page"><a href="#prices">Services and prices</a><a href="#visit">First visit</a><a href="#care">Hair care</a><a href="#find">Find us</a></nav>
-<a class="btn" href="#book">Book</a></div></header>
+<header><div class="in"><b>Sacks Appeal</b>
+<nav aria-label="Page"><a href="#prices">Services</a><a href="#visit">First visit</a><a href="#care">Hair care</a><a href="#find">Find me</a></nav>
+<a class="btn" href="#book"><span class="long">Request an appointment</span><span class="short">Book</span></a></div></header>
 
 <main>
 <section class="dark hero" id="top">
 <div class="in">
-<div><h1>Haircuts, color and styling with David</h1>
-<p>David is a licensed stylist at Zimmiz Hair Designers in Ponte Vedra Beach. See Zimmiz's New Talent prices, plan your visit, then call and ask for him.</p>
-<div class="go"><a class="btn" href="#book">Book with David</a><a class="btn line" href="#prices">See prices</a></div></div>
+<div><span class="pill">Now booking at Zimmiz Hair Designers</span><h1>Hair by David.</h1>
+<p>Extensions, color, cuts and waxing in Ponte Vedra Beach. Engineer-level precision, salon-level care.</p>
+<p class="lang">English &amp; <span lang="es">Español</span> · <span lang="es">Hablo español</span></p>
+<div class="go"><a class="btn" href="#book">Request an appointment</a><a class="btn line" href="#prices">See prices</a></div></div>
 <figure class="pic" id="pic" hidden></figure>
 </div>
 <svg class="waves" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
@@ -98,31 +105,33 @@ footer{background:var(--deep);color:#dcebe7;font-size:16px}footer .in{display:fl
 </section>
 
 <section class="facts"><div class="in">
-<div><b>Haircuts from $45</b>Cut and blowdry from $65</div>
+<div><b>Haircuts from $45</b>Cut &amp; Blowdry from $65</div>
 <div><b>Open Monday to Saturday</b><span id="today">Evenings to 8 PM Tuesday to Thursday</span></div>
 <div><b>Not sure what to book?</b>Consultations are free</div>
 </div></section>
 
 <section class="band" id="prices"><div class="in">
-<h2>Services and prices</h2>
-<p class="lead">These are Zimmiz's 2026 New Talent prices. A plus sign means the price starts there, so ask David for your price before you begin. When you call, the front desk can tell you which services he's booking now.</p>
+<p class="eye">Sacks Appeal at Zimmiz</p><h2>The Service Menu</h2>
 <div class="menu" id="menu"></div>
-<p class="note">Color correction and first-time extensions need a consultation before you book. Zimmiz takes all major credit cards.</p>
+<p class="note">New Talent pricing at Zimmiz Hair Designers, 2026. A + means “starting at.” Your final price depends on your hair’s length, thickness and history, and is confirmed at your consultation.</p>
+<p class="note">When you call, the front desk can tell you which services I’m booking now. Zimmiz takes all major credit cards.</p>
 </div></section>
 
 <section class="band book" id="book"><div class="in">
-<div><h2>Book with David</h2>
-<p class="lead">Choose a service, a day and a time. Then call Zimmiz and ask for David. What to say is written out for you.</p>
-<p>Zimmiz front desk: <a href="tel:+19042850503">(904) 285-0503</a>, Monday to Saturday.</p></div>
+<div><h2>Request an appointment</h2>
+<p class="lead">Pick a service, a day and a time. Then call Zimmiz and ask for David. What to say is written out for you. The Zimmiz front desk books it in their system and confirms with you.</p>
+<p><b>Where:</b> Zimmiz Hair Designers<br><a href="https://www.google.com/maps/search/?api=1&query=Zimmiz+Hair+Designers+282+Solana+Road+Ponte+Vedra+Beach+FL+32082">282 Solana Rd, Ponte Vedra Beach, FL 32082</a></p>
+<p style="margin-top:14px"><b>Front desk:</b> <a href="tel:+19042850503">(904) 285-0503</a>, Monday to Saturday</p></div>
 <form id="f">
 <label class="wide" for="svc">What would you like?<select id="svc"></select></label>
 <label for="day">Day<input id="day" type="date" required></label>
 <label for="time">Time<select id="time"></select></label>
 <label for="who">Your name<input id="who" autocomplete="name" maxlength="60"></label>
-<label for="new">First visit with David?<select id="new"><option>Yes, first visit</option><option>No, I've been before</option></select></label>
-<label class="wide" for="more">Anything he should know?<textarea id="more" maxlength="300" placeholder="Your hair now, what you'd like, any allergies to hair color"></textarea></label>
+<label for="new">First visit with me?<select id="new"><option>Yes, first visit</option><option>No, I've been before</option></select></label>
+<label class="wide" for="more">Anything I should know?<textarea id="more" maxlength="300" placeholder="Your hair now, what you'd like, any allergies to hair color"></textarea></label>
 <div class="wide"><b>What to say</b><p id="say"></p></div>
 <div class="wide go"><button class="btn" id="send" type="submit">Call (904) 285-0503</button><button class="btn line" id="copy" type="button">Copy these words</button></div>
+<p class="wide note">Nothing is sent from this page. Your call makes the request, and the front desk confirms the time.</p>
 <p class="wide" id="msg" role="status"></p>
 </form>
 </div></section>
@@ -131,39 +140,66 @@ footer{background:var(--deep);color:#dcebe7;font-size:16px}footer .in{display:fl
 <h2>Your first visit</h2>
 <div class="steps">
 <div><h3>Before you come</h3><p>Save two or three photos of hair you like. If you've colored, bleached, permed or straightened your hair in the past year, make a note of when.</p></div>
-<div><h3>When you sit down</h3><p>You and David talk first: what you like, what you don't, and how much time you want to spend on your hair at home. If you've ever reacted to hair color, tell him before anything is mixed.</p></div>
+<div><h3>When you sit down</h3><p>You and I talk first: what you like, what you don't, and how much time you want to spend on your hair at home. If you've ever reacted to hair color, tell me before anything is mixed.</p></div>
 <div><h3>If plans change</h3><p>Please give 24 hours' notice when you can. Zimmiz may charge for late changes and missed appointments.</p></div>
 </div></div></section>
 
 <section class="band dark" id="care"><div class="in">
 <h2>Hair care between visits</h2>
 <div class="tips" id="tips"></div>
-<p class="src">From David's own aftercare advice, and from the <a href="https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips">American Academy of Dermatology</a>, <a href="https://health.clevelandclinic.org/how-to-protect-your-hair-from-chlorine">Cleveland Clinic</a> and the <a href="https://www.fda.gov/cosmetics/products/hair-dyes">FDA</a>.</p>
+<p class="src">From my own aftercare advice, and from the <a href="https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips">American Academy of Dermatology</a>, <a href="https://health.clevelandclinic.org/how-to-protect-your-hair-from-chlorine">Cleveland Clinic</a> and the <a href="https://www.fda.gov/cosmetics/products/hair-dyes">FDA</a>.</p>
 </div></section>
 
 <section class="band find" id="find"><div class="in">
-<div><h2>Find David at Zimmiz</h2>
-<address>Zimmiz Hair Designers<br>282 Solana Road<br>Ponte Vedra Beach, FL 32082</address>
+<div><h2>Find me at Zimmiz</h2>
+<address>Zimmiz Hair Designers<br>282 Solana Rd<br>Ponte Vedra Beach, FL 32082</address>
 <p>In the Winn-Dixie shopping center, at the corner of A1A and Solana Road.</p>
-<p style="margin:20px 0 0" class="go"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Zimmiz+Hair+Designers+282+Solana+Road+Ponte+Vedra+Beach+FL+32082">Get directions</a><a class="btn line" href="tel:+19042850503">Call (904) 285-0503</a></p></div>
+<p style="margin:20px 0 0" class="go"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Zimmiz+Hair+Designers+282+Solana+Road+Ponte+Vedra+Beach+FL+32082">Get directions</a><a class="btn line" href="tel:+19042850503">Call (904) 285-0503</a></p>
+<p style="margin-top:22px" id="insta" hidden></p></div>
 <div><h3>Hours</h3><ul class="hrs" id="hrs"></ul><p style="margin-top:12px;color:var(--soft)">Holiday hours may differ, so please call first.</p></div>
 </div></section>
 </main>
 
-<footer><div class="in"><span>David at Zimmiz Hair Designers</span><span>282 Solana Road, Ponte Vedra Beach</span><a href="https://zimmizhairdesigners.com/">zimmizhairdesigners.com</a></div></footer>
+<footer><div class="in"><div><b>Sacks Appeal</b><br>Services performed at Zimmiz Hair Designers, a licensed salon, 282 Solana Rd, Ponte Vedra Beach, FL 32082.<br><span lang="es">Se habla español.</span></div><a href="https://zimmizhairdesigners.com/">zimmizhairdesigners.com</a></div></footer>
 
 <script>
 {
 /* THINGS TO FILL IN. Everything else on the page follows from here. */
 const PHONE = '';      // David's booking number, like +19045550123. Empty = the button calls Zimmiz.
 const PHOTO = '';      // David's photo file, like david.jpg
+const INSTA = '';      // sacksappeal.hair, once instagram.com/sacksappeal.hair opens. Empty = no Instagram line.
 const OPEN = {1:[9,17],2:[9,20],3:[9,20],4:[9,20],5:[9,18],6:[9,18]};   // Zimmiz's hours, Sunday closed
-const MENU = [
- ['Cuts and styling',[['Haircut','$45+'],['Cut and blowdry','$65+'],['Shampoo and blowdry','$45+'],["Men's cut",'$35+'],["Kids' cut",'$25+'],['Bangs','$15+'],['Updo','$75+'],['Additional styling','$20+']]],
- ['Color',[['Root touch-up','$70+','New growth only'],['All-over color','$90+'],['Root shadow','$55+','Softens the line where new growth starts'],['Toner','$35'],["Men's color blending",'$30+'],['Additional color','$30+'],['Color correction','$85+ an hour','Consultation first']]],
- ['Highlights and blonding',[['Full highlight','$140+'],['Partial highlight','$110+'],['Accent highlight','$70+','10 foils or fewer'],['Balayage','$130+','Lightener painted on by hand'],['Hand-painted accents','$80+','5 or fewer'],['Platinum card','$150+','Very fine, close foils for the lightest blonde']]],
- ['Texture and treatments',[['Perm','$90+'],['Brazilian smoothing','$250+'],['Extensions','Ask David','Consultation first'],['Mask','$20'],['Wax or tint','$25']]]
+const MENU = [   // David's groups, services and lines; Zimmiz's 2026 New Talent prices
+ ['Cuts','Shaped for you, made easy to wear.',[
+  ['Haircut','$45+','Shaped to your face, texture and everyday routine.'],
+  ['Cut & Blowdry','$65+','A fresh cut finished with a smooth, bouncy blowout.'],
+  ['Men’s Cut','$35+','Clean, sharp and easy to style at home.'],
+  ['Kid’s Cut','$25+','Gentle and quick for little clients.'],
+  ['Bang Trim','$15+','A quick refresh between cuts.']]],
+ ['Color','From soft refresh to full transformation.',[
+  ['Root Touch-Up','$70+','Covers regrowth and grays at the root.'],
+  ['Global Color','$90+','One rich color from roots to ends.'],
+  ['Toner','$35','Cancels brassiness and refreshes your tone.'],
+  ['Root Shadow','$55+','A soft, darker root for a natural, lived-in blend.'],
+  ['Accent Highlight','$70+','Up to 10 foils for a little pop of brightness.'],
+  ['Hand-Painted Accents','$80+','Up to 5 painted pieces for soft, natural light.'],
+  ['Partial Highlight','$110+','Brightness around your face and part.'],
+  ['Balayage','$130+','Hand-painted, soft and natural as it grows out.'],
+  ['Full Highlight','$140+','Dimension and brightness all over.'],
+  ['Men’s Color Blending','$30+','Softens gray so it looks natural, not colored.'],
+  ['Additional Color','$30+','Extra color for long or thick hair.']]],
+ ['Styling','For everyday or your big night.',[
+  ['Shampoo & Blowdry','$45+','A relaxing wash and a polished blowout.'],
+  ['Updo','$75+','Weddings, proms and special events.'],
+  ['Additional Styling','$20+','Curls, waves or extra finishing on any service.'],
+  ['Perm','$90+','Lasting curl or body, shaped for your hair.'],
+  ['Hydrating Mask','$20','Add-on treatment for softness and shine.']]],
+ ['Extensions & More','Length, volume and finishing touches.',[
+  ['Tape-In & Sew-In Extensions','Consultation','Matched to your color and texture. Priced after we see your hair.'],
+  ['Brow & Face Wax','$25','Clean, gentle brow and face care.'],
+  ['Color Correction','$85/hr+','Fixing color that went wrong. Starts with a consultation.']]]
 ];
+const CONSULT = ['Tape-In & Sew-In Extensions','Color Correction'];   // these ask for a consultation, not a booking
 const TIPS = [
  ['Beach and pool days',['Wet your hair with fresh water first, then smooth in a leave-in conditioner. It soaks up less chlorine and salt.','Rinse as soon as you get out, then wash with a swimmers\u2019 shampoo and follow with a deep conditioner.','Blonde hair can pick up a green tint in the pool. A swim cap helps.']],
  ['The first weeks after color',['Wait two to three days before your first wash, and skip oils that week.','Then wash two or three times a week with a sulfate-free shampoo and cool water. Always condition.','A little color in the water at first is normal.','Wear a hat in strong sun. Sun can fade color.']],
@@ -174,12 +210,13 @@ const TIPS = [
 ];
 const D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'], $=i=>document.getElementById(i), h=n=>(n%12||12)+(n%1?':30':'')+(n<12?' AM':' PM');
 const clock=n=>{const w=Math.floor(n);return (w%12||12)+(n%1?':30':':00')+(w<12?' AM':' PM')};
-$('menu').innerHTML=MENU.map(([t,l])=>`<div><h3>${t}</h3><ul>${l.map(([a,b,c])=>`<li><span>${a}${c?`<small>${c}</small>`:''}</span><b>${b}</b></li>`).join('')}</ul></div>`).join('');
+$('menu').innerHTML=MENU.map(([t,q,l])=>`<div><h3>${t}</h3><p>${q}</p><ul>${l.map(([a,b,c])=>`<li><span>${a}<small>${c}</small></span><b>${b}</b></li>`).join('')}</ul></div>`).join('');
 $('tips').innerHTML=TIPS.map(([t,l])=>`<div><h3>${t}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 const now=new Date(), wd=now.getDay();
 $('hrs').innerHTML=[1,2,3,4,5,6,0].map(d=>`<li${d===wd?' class="now"':''}><span>${D[d]}${d===wd?', today':''}</span><b>${OPEN[d]?h(OPEN[d][0])+' to '+h(OPEN[d][1]):'Closed'}</b></li>`).join('');
-$('svc').innerHTML='<option>Not sure yet, I\u2019d like a free consultation</option>'+MENU.map(([t,l])=>`<optgroup label="${t}">${l.map(([a,b])=>`<option value="${a}">${a}, ${b}</option>`).join('')}</optgroup>`).join('');
-if(PHOTO){const i=new Image();i.src=PHOTO;i.alt='David at Zimmiz Hair Designers';$('pic').replaceChildren(i);$('pic').hidden=false}
+$('svc').innerHTML='<option>Not sure yet, I\u2019d like a free consultation</option>'+MENU.map(([t,,l])=>`<optgroup label="${t}">${l.map(([a,b])=>`<option value="${a}">${a}, ${b}</option>`).join('')}</optgroup>`).join('');
+if(PHOTO){const i=new Image();i.src=PHOTO;i.alt='David of Sacks Appeal';$('pic').replaceChildren(i);$('pic').hidden=false}
+if(INSTA){$('insta').innerHTML=`More on Instagram: <a href="https://www.instagram.com/${INSTA}/">@${INSTA}</a>`;$('insta').hidden=false}
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const next=new Date(now);do next.setDate(next.getDate()+1);while(!OPEN[next.getDay()]);
 $('day').min=iso(next);$('day').value=iso(next);
@@ -188,7 +225,7 @@ function times(){const d=picked(),o=d&&OPEN[d.getDay()],keep=$('time').value,out
  $('time').innerHTML=out.map(x=>`<option>${x}</option>`).join('')||'<option value="">Closed that day</option>';if(out.includes(keep))$('time').value=keep;
  $('msg').textContent=d&&!o?'Zimmiz is closed on Sundays. Please pick another day.':''}
 function text(){const d=picked(),day=d?d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}):'(pick a day)',s=$('svc').value,who=$('who').value.trim()||'(your name)',m=$('more').value.trim();
- return `Hi, this is ${who}. ${s.startsWith('Not sure')?"I'd like a free consultation with David":"I'd like to book David: "+s.toLowerCase().replace('brazilian','Brazilian')}. Is ${day} at ${$('time').value||'(pick a time)'} open? ${$('new').value.startsWith('Yes')?"It's my first visit with him.":"I've been to him before."}${m?' '+m:''}`}
+ return `Hi, this is ${who}. ${s.startsWith('Not sure')?"I'd like a free consultation with David":(CONSULT.includes(s)?"I'd like a consultation with David about ":"I'd like to book David: ")+s.toLowerCase().replace(' & ',' and ')}. Is ${day} at ${$('time').value||'(pick a time)'} open? ${$('new').value.startsWith('Yes')?"It's my first visit with him.":"I've been to him before."}${m?' '+m:''}`}
 const show=()=>{$('say').textContent=text()};
 $('f').addEventListener('input',e=>{if(e.target.id==='day')times();show()});
 $('f').addEventListener('submit',e=>{e.preventDefault();if(!$('time').value){$('msg').textContent='Please pick a day when Zimmiz is open.';return}
