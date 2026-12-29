@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sacks Appeal: Hair by David, Ponte Vedra Beach</title>
-<meta name="description" content="Sacks Appeal: hair by David at Zimmiz Hair Designers. Extensions, color, cuts and waxing in Ponte Vedra Beach. English &amp; Español. See prices and request an appointment.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sacks Appeal: Hair by David Sacks, Ponte Vedra Beach</title>
+<meta name="description" content="Sacks Appeal: hair by David Sacks at Zimmiz Hair Designers. Extensions, color, cuts and waxing in Ponte Vedra Beach. English &amp; Español. See prices and request an appointment.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -72,6 +72,10 @@ footer{background:var(--deep);color:#dcebe7;font-size:16px}footer .in{display:fl
 @media(max-width:760px){.hero .in,.menu,.menu>div:nth-child(4) ul,.book .in,.find .in,.steps,.tips{grid-template-columns:minmax(0,1fr)}.menu>div:nth-child(2){grid-row:auto}.menu{grid-template-rows:none}.hero .in{padding-bottom:170px}.pic{width:min(72%,270px)}.facts .in{gap:16px;grid-template-columns:minmax(0,1fr)}.steps{gap:26px}}
 @media(max-width:480px){.long{display:none}.short{display:inline}form{grid-template-columns:minmax(0,1fr)}.go .btn{flex:1 1 100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero .who{font-size:21px;font-weight:600;margin:12px 0 -8px;color:#fff}.hero .where{font-size:17px;margin:18px 0 0}.hero .where a{display:inline-block;padding:10px 0;text-underline-offset:4px}
+.bar{display:none}
+@media(max-width:900px){.bar{position:fixed;inset:auto 0 0;z-index:6;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));background:var(--deep);box-shadow:0 -2px 14px rgb(0 0 0/.25)}
+.bar a{display:grid;place-items:center;min-height:48px;border-radius:12px;color:#fff;font-weight:600;font-size:16px;text-decoration:none}.bar .b{background:var(--honey);color:#2a1a06}body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}header .btn{display:none}}
 </style>
 </head>
 <body>
@@ -84,9 +88,11 @@ footer{background:var(--deep);color:#dcebe7;font-size:16px}footer .in{display:fl
 <section class="dark hero" id="top">
 <div class="in">
 <div><span class="pill">Now booking at Zimmiz Hair Designers</span><h1>Hair by David.</h1>
+<p class="who">David Sacks, licensed cosmetologist</p>
 <p>Extensions, color, cuts and waxing in Ponte Vedra Beach. Engineer-level precision, salon-level care.</p>
 <p class="lang">English &amp; <span lang="es">Español</span> · <span lang="es">Hablo español</span></p>
-<div class="go"><a class="btn" href="#book">Request an appointment</a><a class="btn line" href="#prices">See prices</a></div></div>
+<div class="go"><a class="btn" href="#book">Request an appointment</a><a class="btn line" href="#prices">See prices</a></div>
+<p class="where"><a href="https://www.google.com/maps/search/?api=1&query=Zimmiz+Hair+Designers+282+Solana+Road+Ponte+Vedra+Beach+FL+32082">282 Solana Road, Ponte Vedra Beach</a></p></div>
 <figure class="pic" id="pic" hidden></figure>
 </div>
 <svg class="waves" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
@@ -160,7 +166,8 @@ footer{background:var(--deep);color:#dcebe7;font-size:16px}footer .in{display:fl
 </div></section>
 </main>
 
-<footer><div class="in"><div><b>Sacks Appeal</b><br>Services performed at Zimmiz Hair Designers, a licensed salon, 282 Solana Rd, Ponte Vedra Beach, FL 32082.<br><span lang="es">Se habla español.</span></div><a href="https://zimmizhairdesigners.com/">zimmizhairdesigners.com</a></div></footer>
+<footer><div class="in"><div><b>Sacks Appeal</b><br>David Sacks · FL Cosmetology License CL1330346<br>Services performed at Zimmiz Hair Designers, a licensed salon, 282 Solana Rd, Ponte Vedra Beach, FL 32082.<br><span lang="es">Se habla español.</span></div><a href="https://zimmizhairdesigners.com/">zimmizhairdesigners.com</a></div></footer>
+<nav class="bar" aria-label="Quick links"><a href="tel:+19042850503">Call</a><a href="https://www.google.com/maps/search/?api=1&query=Zimmiz+Hair+Designers+282+Solana+Road+Ponte+Vedra+Beach+FL+32082">Directions</a><a href="#prices">Prices</a><a class="b" href="#book">Book</a></nav>
 
 <script>
 {
@@ -215,7 +222,7 @@ $('tips').innerHTML=TIPS.map(([t,l])=>`<div><h3>${t}</h3><ul>${l.map(x=>`<li>${x
 const now=new Date(), wd=now.getDay();
 $('hrs').innerHTML=[1,2,3,4,5,6,0].map(d=>`<li${d===wd?' class="now"':''}><span>${D[d]}${d===wd?', today':''}</span><b>${OPEN[d]?h(OPEN[d][0])+' to '+h(OPEN[d][1]):'Closed'}</b></li>`).join('');
 $('svc').innerHTML='<option>Not sure yet, I\u2019d like a free consultation</option>'+MENU.map(([t,,l])=>`<optgroup label="${t}">${l.map(([a,b])=>`<option value="${a}">${a}, ${b}</option>`).join('')}</optgroup>`).join('');
-if(PHOTO){const i=new Image();i.src=PHOTO;i.alt='David of Sacks Appeal';$('pic').replaceChildren(i);$('pic').hidden=false}
+if(PHOTO){const i=new Image();i.src=PHOTO;i.alt='David Sacks of Sacks Appeal';$('pic').replaceChildren(i);$('pic').hidden=false}
 if(INSTA){$('insta').innerHTML=`More on Instagram: <a href="https://www.instagram.com/${INSTA}/">@${INSTA}</a>`;$('insta').hidden=false}
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const next=new Date(now);do next.setDate(next.getDate()+1);while(!OPEN[next.getDay()]);
